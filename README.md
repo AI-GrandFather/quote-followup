@@ -22,7 +22,7 @@ For roofers, plumbers, painters, cleaners and anyone else who sends estimates. Y
 
 Any CSV with a **customer** and the **date you sent the quote**. Total, status, email, phone, job name and expiration date make the messages better. The columns can be in any order.
 
-In Jobber, open Reports, Quotes and [choose Export to CSV](https://help.getjobber.com/en/articles/reports-basics/). It also reads reports that list the customer's name above their estimates, as QuickBooks does. If your program saves an Excel file, open it and save it as CSV.
+In Jobber, open Reports, Quotes and choose Export to CSV. It also reads reports that list the customer's name above their estimates, as QuickBooks does. If your program saves an Excel file, open it and save it as CSV.
 
 I made the sample files by hand from how these reports are described. I haven't tested exports from every program, so if yours isn't read correctly, [send me the first line with the column names](https://github.com/AI-GrandFather/quote-followup/issues/new), without customer details.
 
