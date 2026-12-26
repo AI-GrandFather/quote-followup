@@ -6,7 +6,7 @@
 
 [![CI](https://github.com/AI-GrandFather/quote-followup/actions/workflows/ci.yml/badge.svg)](https://github.com/AI-GrandFather/quote-followup/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-![The total without an answer, and a finished email and text message for the first customer](docs/screenshot.png)
+![The page shows how much is waiting for an answer, then one message per customer](docs/screenshot.png)
 
 For roofers, plumbers, painters, cleaners and anyone else who sends estimates. You read every message and send it yourself.
 
