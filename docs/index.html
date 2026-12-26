@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Follow up on quotes that never got an answer, free</title>
+<meta name="description" content="Drop in your quote list from Jobber, Housecall Pro or QuickBooks. Get one polite email and text message per customer who never answered. Nothing is uploaded.">
+<meta property="og:title" content="Quotes without an answer? Follow up in minutes.">
+<meta property="og:description" content="One polite email and text message per customer. Free, and nothing is uploaded.">
+<meta property="og:image" content="https://ai-grandfather.github.io/quote-followup/screenshot.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12151b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28">quote-followup</a><nav><a href="https://github.com/AI-GrandFather/quote-followup">GitHub</a><a href="https://atharbuilds.com">Set it up for me</a></nav></header>
+<main>
+  <h1>You sent the quote. They never answered.</h1>
+  <p class="lead">Drop in your quote list from Jobber, Housecall Pro or QuickBooks. You get one short follow-up per customer, worded by how long they have been quiet. You read it and you send it.</p>
+  <label class="drop" id="drop"><input type="file" id="file" accept=".csv,.txt,.tsv"><strong>Choose your quote list</strong><span>or drop the CSV file here</span></label>
+  <p class="private">Your customers’ details stay on your device. The page is not allowed to send them anywhere.</p>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="result" hidden>
+    <div class="top"><div><p class="dim" id="note"></p><p class="total" id="total"></p><ul class="counts" id="counts"></ul></div>
+      <div class="me"><label>Your name<input id="name" autocomplete="name"></label><label>Your company<input id="company" autocomplete="organization"></label><label>Phone (optional)<input id="phone" type="tel" autocomplete="tel"></label></div></div>
+    <div id="list"></div>
+    <details id="skippedBox"><summary id="skippedCount"></summary><ul id="skipped"></ul></details>
+  </section>
+  <section class="foot">
+    <h2>What should be in the file?</h2>
+    <p>A customer and the date you sent the quote. The total, status, email, phone and job name make the messages better. In Jobber, open Reports, Quotes and choose Export to CSV. If your program saves an Excel file, open it and save it as CSV.</p>
+    <h2>Who is left out?</h2>
+    <p>Quotes that were accepted, declined or closed, quotes from the last three days, and customers who said yes to another quote around the same time. Drafts you never sent are listed, so you can still send them.</p>
+    <h2>Want this to run by itself?</h2>
+    <p>I connect it to the program you use and write the messages in your own words, for a fixed price. Write to <a href="mailto:athar@atharbuilds.com">athar@atharbuilds.com</a>.</p>
+    <p class="dim">The sample customers are made up. Only text customers who gave you their number for this. MIT licensed, by <a href="https://atharbuilds.com">Athar Builds</a>. Not affiliated with Jobber, Housecall Pro or QuickBooks.</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "name": "quote-followup",
+  "version": "0.1.0",
+  "description": "Turn your list of unanswered quotes into polite follow-ups, one per customer. Works with Jobber, Housecall Pro, QuickBooks and any CSV. Nothing is uploaded or sent for you.",
+  "type": "module",
+  "bin": {
+    "quote-followup": "bin/quote-followup.js"
+  },
+  "exports": "./src/core.js",
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "mkdir -p docs/lib && cp src/*.js docs/lib/ && cp examples/quotes.csv docs/"
+  },
+  "keywords": [
+    "quotes",
+    "estimates",
+    "follow-up",
+    "contractor",
+    "sales",
+    "small-business",
+    "jobber",
+    "housecall-pro",
+    "quickbooks",
+    "home-services",
+    "email"
+  ],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AI-GrandFather/quote-followup.git"
+  },
+  "homepage": "https://ai-grandfather.github.io/quote-followup/",
+  "bugs": "https://github.com/AI-GrandFather/quote-followup/issues"
+}

@@ -1,0 +1,12 @@
+Quote #,Client name,Client email,Client phone,Title,Total ($),Status,Sent date,Expiration date,Approved date
+1041,Dana Whitfield,dana.whitfield@example.com,(512) 555-0142,Roof replacement,"14,850.00",Awaiting response,2027-01-06,2027-02-05,
+1038,Marcus Bell,marcus.bell@example.com,(512) 555-0118,Gutter guards,"2,340.00",Awaiting response,2026-12-28,2027-01-27,
+1035,Oak Street Bakery,office@oakstreet.example.com,(512) 555-0177,Flat roof repair,"6,200.00",Awaiting response,2026-12-01,2026-12-31,
+1034,Oak Street Bakery,office@oakstreet.example.com,(512) 555-0177,Skylight,"1,950.00",Awaiting response,2026-12-01,2026-12-31,
+1029,Priya Raman,priya.raman@example.com,(512) 555-0163,Architectural shingles,"18,400.00",Approved,2026-12-10,,2026-12-18
+1030,Priya Raman,priya.raman@example.com,(512) 555-0163,Metal roof,"27,900.00",Awaiting response,2026-12-10,,
+1022,Leo Hartman,,(512) 555-0190,Storm damage inspection and repair,"3,475.00",Awaiting response,2026-08-20,2026-09-19,
+1044,Grace Kim,grace.kim@example.com,(512) 555-0155,Chimney flashing,"1,120.00",Awaiting response,2027-01-14,,
+1040,Tom Alvarez,tom.alvarez@example.com,(512) 555-0121,Full tear-off,"16,300.00",Changes requested,2027-01-04,,
+1043,Hill Country Dental,front@hcdental.example.com,(512) 555-0109,Roof coating,"9,800.00",Draft,2027-01-11,,
+1019,Nina Osei,nina.osei@example.com,(512) 555-0134,Fascia and soffit,"4,050.00",Archived,2026-11-02,,
