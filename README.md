@@ -34,7 +34,7 @@ With Node.js 20 or newer:
 npx github:AI-GrandFather/quote-followup quotes.csv --name "Ana Ruiz" --company "Ruiz Roofing" --text
 ```
 
-It saves a draft for each customer that you can open in your mail program. Customers who got a draft in the last seven days are left out, so you can run it as often as you like. `--help` shows all options.
+It saves a draft for each customer that you can open in your mail program. Delete a draft once you have sent it. Run it again whenever you like: unsent drafts are updated, answered quotes disappear, and nobody gets a second message within seven days. `--help` shows all options.
 
 ## Good to know
 
@@ -44,7 +44,7 @@ It saves a draft for each customer that you can open in your mail program. Custo
 
 ## Want it to run by itself?
 
-I connect it to the program you use and write the messages in your own words, for a fixed price: [atharbuilds.com](https://atharbuilds.com) or [athar@atharbuilds.com](mailto:athar@atharbuilds.com).
+I connect it to the program you use and write the messages in your own words, for a fixed price: [atharbuilds.com/cashpulse-ops](https://atharbuilds.com/cashpulse-ops/) or [athar@atharbuilds.com](mailto:athar@atharbuilds.com).
 
 ## License
 

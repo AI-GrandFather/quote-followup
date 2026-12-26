@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFile } from 'node:child_process';
-import { mkdtempSync, readFileSync, readdirSync } from 'node:fs';
+import { mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
@@ -87,14 +87,15 @@ test('explains files it cannot use, and stays fast on big ones', () => {
   assert.ok(performance.now() - start < 4000);
 });
 
-test('the command saves drafts, does not nag, and removes answered quotes', async () => {
+test('the command saves drafts, keeps unsent ones and does not nag', async () => {
   const out = join(mkdtempSync(join(tmpdir(), 'quotes-')), 'drafts'), example = file('examples/quotes.csv'), args = [example, '--out', out, '--name', 'Ana Ruiz', '--company', 'Ruiz Roofing'];
   const first = await run(...args, '--today', '2027-01-15', '--text');
   assert.equal(first.code, 0, first.err);
-  assert.match(first.out, /\$14,850\.00\s+9 days\s+Dana Whitfield[\s\S]*Text: Hi Dana, this is Ana[\s\S]*Waiting for an answer: \$28,815\.00 in 5 quotes[\s\S]*4 drafts saved/);
+  assert.match(first.out, /\$14,850\.00\s+9 days\s+Dana Whitfield[\s\S]*Text: Hi Dana, this is Ana[\s\S]*Waiting for an answer: \$28,815\.00 in 5 quotes[\s\S]*4 new drafts saved/);
   assert.deepEqual(readdirSync(out).sort(), ['dana-whitfield.eml', 'history.json', 'leo-hartman.eml', 'marcus-bell.eml', 'oak-street-bakery.eml']);
-  assert.match((await run(...args, '--today', '2027-01-17')).out, /Not written to again yet \(add --again-after 0 to do it anyway\):\n  Dana Whitfield: got a draft 2 days ago/);
-  assert.deepEqual(readdirSync(out).filter((f) => f.startsWith('dana')), []);
+  rmSync(join(out, 'dana-whitfield.eml')); // sent, so the owner deleted it
+  assert.match((await run(...args, '--today', '2027-01-17')).out, /still in the folder[\s\S]*marcus-bell\.eml, from 2 days ago[\s\S]*Dana Whitfield: got a draft 2 days ago/);
+  assert.deepEqual(readdirSync(out).filter((f) => f.endsWith('.eml')).sort(), ['grace-kim.eml', 'leo-hartman.eml', 'marcus-bell.eml', 'oak-street-bakery.eml'], 'Dana stays away, and Grace is old enough now');
   const [json, none, help] = await Promise.all([run(example, '--json', '--today', '2027-01-15'), run('nope.csv'), run()]);
   assert.equal(JSON.parse(json.out).customers.length, 4);
   assert.deepEqual([none.code, help.code], [1, 2]);

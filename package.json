@@ -1,6 +1,6 @@
 {
   "name": "quote-followup",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turn your list of unanswered quotes into polite follow-ups, one per customer. Works with Jobber, Housecall Pro, QuickBooks and any CSV. Nothing is uploaded or sent for you.",
   "type": "module",
   "bin": {

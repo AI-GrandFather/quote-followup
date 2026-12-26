@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Unsent drafts stay in the folder and are updated when you run the command again. Only drafts for answered quotes are removed
+
 ## 0.1.0
 
 - One follow-up per customer for quotes without an answer, as an email and a text message
